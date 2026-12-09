@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Место, в котором нет состояния</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta name="description" content="Метод работы с состояниями через создание места напротив. Тревога, обида, апатия, вина.">
+  <style>
+    :root { --bg: #0f0f0f; --card: #1a1a1a; --text: #e8e8e8; --muted: #a0a0a0; --accent: #8a9ba8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    header { padding: 1rem 1.2rem; border-bottom: 1px solid #2a2a2a; position: sticky; top: 0; background: rgba(15,15,15,0.95); backdrop-filter: blur(10px); z-index: 100; }
+    nav.top-menu { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.92rem; }
+    nav.top-menu a { color: var(--muted); text-decoration: none; }
+    nav.top-menu a:hover { color: var(--text); }
+    main { max-width: 800px; margin: 0 auto; padding: 1.5rem 1.2rem 4rem; }
+    h1 { font-size: 1.9rem; font-weight: 500; margin-bottom: 0.6rem; }
+    h2 { font-size: 1.4rem; font-weight: 500; margin: 2.5rem 0 1rem; }
+    .lead { color: var(--muted); margin-bottom: 2rem; }
+    .card { background: var(--card); border-radius: 12px; padding: 1.2rem; margin-bottom: 1rem; }
+    .text-link { display: block; color: var(--text); text-decoration: none; padding: 0.8rem 0; border-bottom: 1px solid #2a2a2a; }
+    .text-link:hover { color: var(--accent); }
+    a.btn { display: inline-block; background: #2a2a2a; color: var(--text); padding: 0.7rem 1.2rem; border-radius: 8px; text-decoration: none; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="top-menu">
+      <a href="#main">Главная</a>
+      <a href="#method">О методе</a>
+      <a href="#schemes">Схемы</a>
+      <a href="#texts">Тексты</a>
+      <a href="#about">Обо мне</a>
+      <a href="#session">Сессия</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Место, в котором нет состояния</h1>
+    <p class="lead">Работа с тревогой, обидой, апатией и другими состояниями через создание места напротив.</p>
+
+    <section id="method">
+      <h2>О методе</h2>
+      <div class="card">
+        <p>Состояние, пока на него смотрят только изнутри, кажется бесконечным. Когда взгляд переносится на место, где этого состояния нет, оно получает границы и может завершаться.</p>
+      </div>
+    </section>
+
+    <section id="texts">
+      <h2>Тексты</h2>
+      <a href="trevoga.html" class="text-link">Почему тревога не уходит и что делать вместо борьбы с ней</a>
+      <a href="gorizont.html" class="text-link">Линия горизонта</a>
+      <a href="otkuda.html" class="text-link">Откуда ты смотришь</a>
+      <a href="tyurma.html" class="text-link">Тюрьма, которую чертит сам узник</a>
+      <a href="singularity.html" class="text-link">Сингулярность и границы</a>
+      <a href="malost.html" class="text-link">Малость нашего существования</a>
+    </section>
+
+    <section id="session">
+      <h2>Сессия</h2>
+      <div class="card">
+        <p>Длительность: 60–90 минут (в зависимости от того, как состояние будет завершаться).</p>
+        <p>За одну сессию мы найдём то место, где вашего состояния нет, и вы сможете завершить то, что держало вас годами.</p>
+        <a href="https://t.me/egorsgandi7" class="btn" target="_blank">Записаться в Telegram</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Обо мне</h2>
+      <div class="card">
+        <p>Георгий Кокурин. Работаю с незавершёнными состояниями. Онлайн и очно (Москва).</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
